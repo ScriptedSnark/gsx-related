@@ -87,4 +87,16 @@
 		"dulltext"		"0"
 		"brighttext"		"0"
 	}
+	"CreditsButton"
+	{
+		"ControlName"		"Button"
+		"fieldName"		"CreditsButton"
+		"xpos"		"16"
+		"ypos"		"236"
+		"wide"		"132"
+		"tall"		"24"
+		"tabPosition"		"1"
+		"labelText"		"#GSX_Credits"
+		"command"		"ShowCredits"
+	}
 }

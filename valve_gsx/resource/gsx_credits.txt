@@ -1,0 +1,51 @@
+GSX // CREDITS
+-------------
+Maintainer: ScriptedSnark
+Contributors:
+- Kv4sMan (testing, proposed fixes)
+- kalhotky (f00d) (blob modules support)
+- BlueStrike5K (turkish localization)
+- tamam (a lot of suggestions, proposed fixes, code)
+- what-username7 (chinese localization)
+
+Supporters:
+- Noghost
+- NeX1nG
+- ilyushka
+- Alflein
+- G_A_M_E_R
+- vp24
+
+Special thanks:
+- [Z] *(int*)0 = 0xDEADBEEF for making this project possible
+- xWhitey for accurate A3D/D3D work
+- FreeSlave for Featureful SDK and researches of engine bugs
+- tmp64 for VGUI2 desktop project WIPs, advices
+
+Referenced projects:
+- ReHLDS
+- half-life1_win32_722
+- ReGameDLL
+- NextClient
+- GoldClient
+- BugfixedHL-Rebased
+- Xash3D-FWGS
+
+Used OSS (open source software):
+- bzip2 - Julian Seward (bzip2 license)
+- Chromium Embedded Framework - CEF contributors (BSD 3-Clause)
+- Discord RPC - Discord (MIT)
+- fontconfig - Keith Packard and contributors (fontconfig license)
+- fpng - Rich Geldreich (Unlicense)
+- FreeType - The FreeType Project (FreeType License)
+- libcurl - Daniel Stenberg and contributors (curl license)
+- LodePNG - Lode Vandevenne (zlib)
+- Mbed TLS - Mbed TLS contributors (Apache-2.0 or GPL-2.0-or-later)
+- miniz - Rich Geldreich and contributors (MIT)
+- MultiEmulator - Alexander Belkin and contributors (MIT)
+- nlohmann/json - Niels Lohmann and contributors (MIT)
+- OpenAL Soft - Chris Robinson and contributors (LGPL-2.0-or-later)
+- Protocol Buffers - Google and contributors (BSD 3-Clause)
+- RapidJSON - Milo Yip and Tencent (MIT)
+- ReGameDLL_CS - ReGameDLL_CS contributors (MIT)
+- SDL2, SDL3 and sdl2-compat - Sam Lantinga and the SDL contributors (zlib)
