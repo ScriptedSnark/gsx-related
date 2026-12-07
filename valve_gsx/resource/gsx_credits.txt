@@ -4,6 +4,7 @@ Maintainer: ScriptedSnark
 Contributors:
 - Kv4sMan (testing, proposed fixes)
 - kalhotky (f00d) (blob modules support)
+- anewnick (cdqke) (design, icon)
 - BlueStrike5K (turkish localization)
 - tamam (a lot of suggestions, proposed fixes, code)
 - what-username7 (chinese localization)
