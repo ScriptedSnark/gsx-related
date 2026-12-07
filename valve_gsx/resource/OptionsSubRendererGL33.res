@@ -233,4 +233,18 @@
 		"labelText"		"#GSX_SoftWater"
 		"textAlignment"		"west"
 	}
+	"FlashlightSpot"
+	{
+		"ControlName"		"CheckButton"
+		"fieldName"		"FlashlightSpot"
+		"xpos"		"258"
+		"ypos"		"244"
+		"wide"		"218"
+		"tall"		"24"
+		"visible"		"1"
+		"enabled"		"1"
+		"tabPosition"		"14"
+		"labelText"		"#GSX_FlashlightSpot"
+		"textAlignment"		"west"
+	}
 }
