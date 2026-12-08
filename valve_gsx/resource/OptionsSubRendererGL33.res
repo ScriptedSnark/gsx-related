@@ -247,4 +247,19 @@
 		"labelText"		"#GSX_FlashlightSpot"
 		"textAlignment"		"west"
 	}
+	"Wad3Luma"
+	{
+		"ControlName"		"CheckButton"
+		"fieldName"		"Wad3Luma"
+		"xpos"		"258"
+		"ypos"		"268"
+		"wide"		"218"
+		"tall"		"24"
+		"visible"		"1"
+		"enabled"		"1"
+		"tabPosition"		"15"
+		"labelText"		"#GSX_Wad3Luma"
+		"tooltiptext"		"#GSX_Wad3LumaHint"
+		"textAlignment"		"west"
+	}
 }
