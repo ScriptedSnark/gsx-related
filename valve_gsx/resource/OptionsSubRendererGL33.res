@@ -259,7 +259,6 @@
 		"enabled"		"1"
 		"tabPosition"		"15"
 		"labelText"		"#GSX_Wad3Luma"
-		"tooltiptext"		"#GSX_Wad3LumaHint"
 		"textAlignment"		"west"
 	}
 }
