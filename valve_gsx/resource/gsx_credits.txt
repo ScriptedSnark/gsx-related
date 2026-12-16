@@ -36,6 +36,7 @@ Used OSS (open source software):
 - bzip2 - Julian Seward (bzip2 license)
 - Chromium Embedded Framework - CEF contributors (BSD 3-Clause)
 - Discord RPC - Discord (MIT)
+- FFmpeg - FFmpeg developers (LGPL-3.0-or-later)
 - fontconfig - Keith Packard and contributors (fontconfig license)
 - fpng - Rich Geldreich (Unlicense)
 - FreeType - The FreeType Project (FreeType License)
