@@ -73,6 +73,26 @@
 		"command"		"Close"
 		"default"		"0"
 	}
+	"Delete"
+	{
+		"ControlName"		"Button"
+		"fieldName"		"Delete"
+		"xpos"		"16"
+		"ypos"		"378"
+		"wide"		"102"
+		"tall"		"24"
+		"autoResize"		"0"
+		"pinCorner"		"2"
+		"visible"		"1"
+		"enabled"		"0"
+		"tabPosition"		"4"
+		"labelText"		"#GSX_Delete"
+		"textAlignment"		"west"
+		"dulltext"		"0"
+		"brighttext"		"0"
+		"command"		"Delete"
+		"default"		"0"
+	}
 	"listpanel_loadgame"
 	{
 		"ControlName"		"ListPanel"
