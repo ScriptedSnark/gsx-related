@@ -2,21 +2,21 @@
   "branches": [
     {
       "name": "plus",
-      "version": "1.7.1-plus",
-      "changelog": "Engine:\n- GL 3.3: Optimized dlight updates and fog/light gamma calculations\n- GL 3.3: Improved shadow rendering performance\n- GL 3.3: Implemented `r_fullbright`, `gl_monolights` and `gl_wireframe`\n- Backported `gl_lowlatency` from HL25\n- Added `r_aspectratio` (accepts values like `4:3`, `4/3` and `1.333`)\n- Added FFmpeg support and startup videos (`media/StartupVids.txt`, `-novid`)\n- Added LOADING texture rendering on startup (can be disabled with `-noloading`)\n- Fixed decals duplicating and shifting after save restore (original bug)\n- Fixed texture binding issues\n- Fixed `cd` command handling in slowhacking protection\n- Fixed out of bounds access when playing invalid CD tracks\n- Improved Unicode handling in chat\n- Improved keyboard input handling (IME related)\n- Extended GSX API, added model preview & video related funcs\n\nGameUI:\n- Added 3D player model preview in Multiplayer options (HL and friends only!!!)\n- Added video support for animated HL25/WON menu logos (`animated_title \"2\"` in `liblist.gam`, use `media/logo.avi` or .webm)\n- Added save deletion button in dialogs\n- Added spray logo WAD generation support on Linux\n\nVGUI2:\n- Fixed potential crash when typing Chinese characters using Pinyin input methods\n- Fixed various IME and Unicode input issues\n- Fixed Unicode handling in Win32 surface\n- Fixed handling of non-ASCII keyboard shortcuts\n- Fixed menu selection issues after deleting and recreating menu items\n- Fixed font texture page handling\n- Improved keyboard navigation in menus\n- Improved text wrapping for localized strings\n\nLauncher:\n- Fixed gibberish non-ASCII text in updater dialogs on Windows\n\nCommon (SDK):\n- Fixed crashes caused by long localized HUD and menu strings\n- Fixed HUD retaining the last weapon after all weapons were stripped\n- Fixed empty weapon slots interfering with weapon selection\n- Fixed last entry in `sound/materials.txt` being ignored if the file had no trailing newline\n- Fixed beam crash\n\nTFC + Opfor + BShift:\n- Fixed players firing their own weapons while taking control of mounted guns\n- Fixed bots losing their fake client flag on respawn\n- Fixed potential crash when removing moving platforms\n- Fixed entity target checks using `targetname` instead of `target`\n- Fixed rotating buttons emitting sparks when rotating around the X axis\n- Fixed incorrect entity activation during map initialization\n- Fixed incorrect player bounding boxes in network baselines\n- Fixed out of bounds reads caused by negative animation sequence numbers\n- Fixed buffer overflows and out-of-bounds reads when loading and playing sentences\n\nOpposing Force + Blue Shift:\n- Fixed train HUD losing its speed setting after loading a save\n- Fixed missing crossbow animation when firing the last bolt\n- Fixed Gauss gun consuming more ammo than available while charging\n- Fixed hand grenades staying primed after being holstered\n- Fixed potential crash when dropping a large number of weapons on death\n- Fixed Ospreys freezing the game on broken or looping flight paths\n- Fixed division by zero in Osprey flight calculations\n\nTeam Fortress Classic:\n- Fixed client treating players with less than 1 HP as dead while they were still alive\n- Fixed primed grenades and caltrops carrying over to the next life\n- Fixed handling of long key bindings in command menus\n\nOpposing Force:\n- Fixed night vision lighting up the player for others\n- Fixed Desert Eagle getting stuck after attempting to fire underwater\n- Fixed charged pipe wrench attacks carrying over after switching weapons\n- Fixed potential crash when a spore dealt damage after its owner was removed\n- Fixed memory leak in rope physics\n- Restored 3rd Pit Drone alert sound\n- Fixed CTF timer carrying over between maps\n- Fixed CTF timer text getting cut off in some languages\n- Fixed CTF target display showing incorrect health after a killing blow\n\nBlue Shift:\n- Fixed RPG refusing to reload or holster after a rocket slowed down and detonated\n- Fixed `multisource` toggling the wrong input when triggered by an unrelated entity\n- Fixed potential crash when a human grunt tried to kick without a valid enemy\n- Fixed potential crash when a talking NPC tried to look at a missing player\n- Fixed handling of invalid `speaker` presets\n- Fixed chat buffer overflows\n- Fixed last character being cut off in chat messages without a trailing newline",
-      "size": 27178577,
-      "browser_download_url": "https://github.com/ScriptedSnark/gsx-related/releases/download/1.7.1-plus/gsx-win32-1.7.1-plus.zip",
-      "size_linux": 22128700,
-      "browser_download_url_linux": "https://github.com/ScriptedSnark/gsx-related/releases/download/1.7.1-plus/gsx-linux-1.7.1-plus.tar.xz"
+      "version": "1.7.2-plus",
+      "changelog": "Engine:\n- GL 3.3: Fixed spot flashlight making studio models and decals black\n- GL 3.3: Added dlight support for decals\n- GL 3.3: Enabled `gl_studio_dlight` by default\n- GL 3.3: Fixed flashlight affecting player model preview\n- GL 3.3: Refactored shaders\n- Fixed tempents init bug\n- Fixed server sending not actual userinfo when player disconnects\n- Increased server reliable datagram size from 4000 to 6000 bytes",
+      "size": 27174267,
+      "browser_download_url": "https://github.com/ScriptedSnark/gsx-related/releases/download/1.7.2-plus/gsx-win32-1.7.2-plus.zip",
+      "size_linux": 22083040,
+      "browser_download_url_linux": "https://github.com/ScriptedSnark/gsx-related/releases/download/1.7.2-plus/gsx-linux-1.7.2-plus.tar.xz"
     },
     {
       "name": "svengine",
-      "version": "1.7.1-svengine",
-      "changelog": "See https://github.com/ScriptedSnark/gsx-related/releases/1.7.1-plus for changelog.\n\nSvengine branch specific changes:\n- Updated svencoop_sdk",
-      "size": 20408450,
-      "browser_download_url": "https://github.com/ScriptedSnark/gsx-related/releases/download/1.7.1-svengine/gsx-win32-1.7.1-svengine.zip",
-      "size_linux": 21283656,
-      "browser_download_url_linux": "https://github.com/ScriptedSnark/gsx-related/releases/download/1.7.1-svengine/gsx-linux-1.7.1-svengine.tar.xz"
+      "version": "1.7.2-svengine",
+      "changelog": "See https://github.com/ScriptedSnark/gsx-related/releases/tag/1.7.2-plus for changelog.",
+      "size": 20403353,
+      "browser_download_url": "https://github.com/ScriptedSnark/gsx-related/releases/download/1.7.2-svengine/gsx-win32-1.7.2-svengine.zip",
+      "size_linux": 21289988,
+      "browser_download_url_linux": "https://github.com/ScriptedSnark/gsx-related/releases/download/1.7.2-svengine/gsx-linux-1.7.2-svengine.tar.xz"
     }
   ]
 }
